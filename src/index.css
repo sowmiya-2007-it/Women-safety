@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #E91E63;
+  --color-secondary: #6A1B9A;
+  --color-accent: #FF4081;
+}
+
+@utility glass-card {
+  background: rgba(18, 10, 28, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 40px 0 rgba(106, 27, 154, 0.15);
+}
+
+@utility glass-card-dark {
+  background: rgba(12, 6, 20, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 16px 48px 0 rgba(0, 0, 0, 0.4);
+}
+
+@utility pink-gradient {
+  background: linear-gradient(135deg, #07030b 0%, #0f061b 50%, #1b0521 100%);
+}
+
+@utility pink-gradient-dark {
+  background: linear-gradient(135deg, #050209 0%, #0c0416 50%, #16041c 100%);
+}
+
+@utility hero-gradient {
+  background: linear-gradient(135deg, #FF4081 0%, #6A1B9A 100%);
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, #FF4081 0%, #E91E63 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-color: #07030b;
+  color: #f1f5f9;
+}
+
+/* Elegant Dark universal style overrides for clean readability and high contrast */
+.bg-white {
+  background-color: rgba(22, 12, 34, 0.6) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Map navigation bars and headers to elegant dark glass */
+nav, aside, header {
+  background-color: rgba(11, 5, 18, 0.8) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Ensure clean link state color indicators in sidebar and bottom navigation */
+aside a, nav a {
+  color: #cbd5e1 !important;
+}
+aside a:hover, nav a:hover {
+  background-color: rgba(255, 64, 129, 0.1) !important;
+  color: #FF4081 !important;
+}
+
+/* Handle system text overrides on dark canvas to guarantee contrast */
+.text-gray-900, .text-gray-800, .text-slate-900, .text-slate-800, .text-zinc-900, .text-zinc-800 {
+  color: #ffffff !important;
+}
+.text-gray-700, .text-gray-600, .text-slate-700, .text-slate-600, .text-zinc-700, .text-zinc-600 {
+  color: #cbd5e1 !important;
+}
+.text-gray-500, .text-gray-400, .text-slate-500, .text-slate-400, .text-zinc-500, .text-zinc-400 {
+  color: #94a3b8 !important;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+}
+
+/* Interactive elements & inputs customization */
+input, select, textarea {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+input::placeholder, textarea::placeholder {
+  color: rgba(255, 255, 255, 0.35) !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #FF4081 !important;
+  box-shadow: 0 0 8px rgba(255, 64, 129, 0.3) !important;
+  outline: none !important;
+}
+
+/* Standard list item dividers and light borders */
+.border-gray-100, .border-gray-200, .border-slate-100, .border-slate-200 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Action button shadows and layout glows */
+.shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+  box-shadow: 0 8px 30px rgba(106, 27, 154, 0.12) !important;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(233, 30, 99, 0.2);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 30, 99, 0.4);
+}
+

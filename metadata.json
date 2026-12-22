@@ -1,0 +1,6 @@
+{
+  "name": "Women Safety Monitoring System",
+  "description": "AI-Enabled Real-Time Women Safety Monitoring and Emergency Alert System.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
